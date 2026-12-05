@@ -3,91 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Farrell Gideon Hutasoit's applied AI portfolio. Explore five projects in multimodal AI, industrial modelling, scientific ML, and software engineering.">
-  <meta name="theme-color" content="#fbfafc">
+  <meta name="description" content="Farrell Gideon Hutasoit's applied AI portfolio. Eight projects in applied machine learning and operations AI.">
+  <meta name="theme-color" content="#f8f9fa">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Farrell Gideon Hutasoit | Applied AI Portfolio">
-  <meta property="og:description" content="Five applied AI projects with benchmarks, results, and source code.">
+  <meta property="og:description" content="Eight applied AI and operations projects with benchmarks, results, and source code.">
   <meta property="og:url" content="https://flarrel.github.io/">
   <title>Farrell Gideon Hutasoit | Applied AI Portfolio</title>
   <link rel="canonical" href="https://flarrel.github.io/">
-  <link rel="stylesheet" href="styles.css?v=project-screenshots">
+  <link rel="stylesheet" href="styles.css?v=project-groups">
 </head>
 <body id="top">
   <a class="skip" href="#work">Skip to projects</a>
   <header class="site-header wrap">
-    <a class="home" href="#top" aria-label="Farrell Hutasoit, home"><span aria-hidden="true">FH</span> Farrell Hutasoit</a>
+    <a class="home" href="#top">Portfolio</a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="button button-small" href="assets/Farrell-Gideon-Hutasoit-CV.pdf">View CV</a>
+      <a href="https://github.com/flarrel">GitHub</a>
+      <a class="button button-small" href="assets/Farrell-Gideon-Hutasoit-CV.pdf" aria-label="View Applied AI CV (PDF)">View CV</a>
     </nav>
   </header>
 
   <main class="wrap">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Applied AI &amp; Machine Learning</p>
-        <h1 id="intro-title">Farrell Gideon Hutasoit</h1>
-        <p class="intro">I’m a computer science student at BINUS University. I build and evaluate AI systems for document retrieval, process modelling, and scientific data.</p>
-      </div>
-      <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+    <section class="intro" aria-labelledby="intro-title">
+      <h1 id="intro-title">Farrell Gideon Hutasoit</h1>
+      <p>Computer Science at BINUS University · Applied AI and machine learning</p>
     </section>
 
     <section class="work" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work</h2>
-      <ul class="gallery" role="list">
-        <li>
-          <a class="card" href="#packaging">
-            <div class="cover cover-packaging"><img src="assets/packaging-api-cover.webp" width="872" height="535" alt=""></div>
-            <div class="card-copy"><h3>Packaging Evidence Lookup</h3><p>Multimodal RAG</p></div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="#heating">
-            <div class="cover cover-heating" aria-hidden="true">
-              <div class="thermal-chart">
-                <div class="thermal-bar"><strong>1.903°</strong><span></span><small>Persistence</small></div>
-                <div class="thermal-bar"><strong>0.392°</strong><span></span><small>Ridge</small></div>
-              </div>
-            </div>
-            <div class="card-copy"><h3>Batch Heating Surrogate</h3><p>Industrial machine learning</p></div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="#manual">
-            <div class="cover cover-manual"><img src="assets/manual-page.webp" width="640" height="480" alt=""></div>
-            <div class="card-copy"><h3>Equipment Manual QA</h3><p>Vision-language agents</p></div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="#lactate">
-            <div class="cover cover-lactate"><img src="assets/lactate-plot.webp" width="848" height="520" alt=""></div>
-            <div class="card-copy"><h3>CCLE Lactate Workflow</h3><p>Scientific machine learning</p></div>
-          </a>
-        </li>
-        <li>
-          <a class="card" href="#support">
-            <div class="cover cover-support"><img src="assets/support-intake-cover.webp" width="592" height="363" alt=""></div>
-            <div class="card-copy"><h3>Support Intake</h3><p>OCR &amp; software testing</p></div>
-          </a>
-        </li>
-      </ul>
+      <h2 id="work-title">Selected projects</h2>
+      <div class="project-index">
+        <section class="project-group" aria-labelledby="applied-title">
+          <header class="group-heading">
+            <h3 id="applied-title">Applied AI</h3>
+            <a href="assets/Farrell-Gideon-Hutasoit-CV.pdf">Applied AI CV <span>(PDF)</span></a>
+          </header>
+          <ul class="project-list">
+            <li><a href="#packaging"><strong>Packaging Evidence Lookup</strong><span>Multimodal retrieval for drug labels</span></a></li>
+            <li><a href="#heating"><strong>Batch Heating Surrogate</strong><span>Temperature forecasting and process simulation</span></a></li>
+            <li><a href="#manual"><strong>Equipment Manual QA</strong><span>Vision-language question answering</span></a></li>
+            <li><a href="#lactate"><strong>CCLE Lactate Workflow</strong><span>Reproducible scientific machine learning</span></a></li>
+            <li><a href="#support"><strong>Support Intake</strong><span>Screenshot OCR and ticket routing</span></a></li>
+          </ul>
+        </section>
+        <section class="project-group" aria-labelledby="operations-title">
+          <header class="group-heading">
+            <h3 id="operations-title">Operations AI</h3>
+            <a href="assets/Farrell-Gideon-Hutasoit-Operations-AI-CV.pdf">Operations AI CV <span>(PDF)</span></a>
+          </header>
+          <ul class="project-list">
+            <li><a href="#incident"><strong>Hosting Incident Routing</strong><span>Monitoring alerts and operator overrides</span></a></li>
+            <li><a href="#triage"><strong>Service Request Triage</strong><span>IT queues and runbook-backed replies</span></a></li>
+            <li><a href="#scheduling"><strong>Outpatient Scheduling Review</strong><span>No-show risk and cited procedures</span></a></li>
+          </ul>
+        </section>
+      </div>
+    </section>
 
-      <div class="stories">
+    <section class="stories" aria-label="Project case studies">
+      <section aria-labelledby="applied-details">
+        <h2 class="details-heading" id="applied-details">Applied AI projects</h2>
         <article class="story" id="packaging" aria-labelledby="packaging-title">
           <div class="story-copy">
             <p class="eyebrow">Multimodal RAG</p>
             <h3 id="packaging-title">Packaging Evidence Lookup</h3>
-            <p>Can you look up a drug package when all you have is its label image? I built a FastAPI service that reranks DailyMed records with PyTorch and checks generated answers against the cited label.</p>
+            <p>I built a FastAPI service that combines text and label images to rerank DailyMed records. It checks each generated answer against the cited label.</p>
             <p class="stack">Python · PyTorch · Qdrant · FastAPI</p>
             <div class="actions">
-              <a class="button" href="https://github.com/flarrel/packaging-evidence-lookup/blob/main/RESULTS.md" aria-label="Read Packaging Evidence Lookup results">Read benchmark</a>
+              <a href="https://github.com/flarrel/packaging-evidence-lookup/blob/main/RESULTS.md" aria-label="Read Packaging Evidence Lookup results">Read benchmark</a>
               <a href="https://github.com/flarrel/packaging-evidence-lookup" aria-label="Packaging Evidence Lookup on GitHub">GitHub</a>
             </div>
           </div>
-          <div class="result result-packaging">
+          <div class="result">
             <strong>14/42 to 42/42</strong>
             <p>Top-1 retrieval improved when the reranker used reference label images on held-out queries.</p>
           </div>
@@ -107,11 +93,11 @@
             <p>I built a heat-balance simulator, trained models to forecast vessel temperature, and used the selected model to recommend heater settings within simulated operating limits.</p>
             <p class="stack">Python · scikit-learn · PyTorch · pandas</p>
             <div class="actions">
-              <a class="button" href="https://github.com/flarrel/batch-heating-surrogate#reference-results" aria-label="Read Batch Heating Surrogate results">Read benchmark</a>
+              <a href="https://github.com/flarrel/batch-heating-surrogate#reference-results" aria-label="Read Batch Heating Surrogate results">Read benchmark</a>
               <a href="https://github.com/flarrel/batch-heating-surrogate" aria-label="Batch Heating Surrogate on GitHub">GitHub</a>
             </div>
           </div>
-          <div class="result result-heating">
+          <div class="result">
             <strong>0.392 vs. 1.903 °C</strong>
             <p>Mean absolute error for ridge regression and the persistence baseline on held-out nominal simulation data. In a separate simulation, 72 of 74 recommended settings met both temperature constraints.</p>
           </div>
@@ -121,17 +107,23 @@
           <div class="story-copy">
             <p class="eyebrow">Vision-language agents</p>
             <h3 id="manual-title">Equipment Manual QA</h3>
-            <p>I built a SmolVLM agent that retrieves a manual page, opens the image when the text is incomplete, and cites the page or abstains when evidence is missing. In the pictured example, it identified the blue AUX connector on page Jade-2-p3.</p>
+            <p>I built a SmolVLM agent that retrieves a manual page, opens the image when the text is incomplete, and cites the page or abstains when evidence is missing. In the example below, it identified the blue AUX connector on page Jade-2-p3.</p>
             <p class="stack">Python · SmolVLM · PyTorch</p>
             <div class="actions">
-              <a class="button" href="https://github.com/flarrel/equipment-manual-qa/blob/main/docs/results.md" aria-label="Read Equipment Manual QA results">Read benchmark</a>
+              <a href="https://github.com/flarrel/equipment-manual-qa/blob/main/docs/results.md" aria-label="Read Equipment Manual QA results">Read benchmark</a>
               <a href="https://github.com/flarrel/equipment-manual-qa" aria-label="Equipment Manual QA on GitHub">GitHub</a>
             </div>
           </div>
-          <div class="result result-manual">
+          <div class="result">
             <strong>22/24 grounded outcomes</strong>
             <p>Selective image reading scored 22/24 with 12 image calls, versus 16/24 with 24 calls for always-image reading on synthetic manuals.</p>
           </div>
+          <details class="demo">
+            <summary>View example manual page</summary>
+            <figure>
+              <a href="assets/manual-page.webp"><img src="assets/manual-page.webp" width="640" height="480" alt="Synthetic Jade-2 port diagram with a blue AUX connector." loading="lazy"></a>
+            </figure>
+          </details>
         </article>
 
         <article class="story" id="lactate" aria-labelledby="lactate-title">
@@ -141,14 +133,20 @@
             <p>I built a Nextflow pipeline that joins expression and metabolomics data and tests prediction on tissue lineages held out from training.</p>
             <p class="stack">Nextflow · Python · scikit-learn</p>
             <div class="actions">
-              <a class="button" href="https://github.com/flarrel/ccle-lactate-workflow/blob/main/RESULTS.md" aria-label="Read CCLE Lactate Workflow results">Read results</a>
+              <a href="https://github.com/flarrel/ccle-lactate-workflow/blob/main/RESULTS.md" aria-label="Read CCLE Lactate Workflow results">Read results</a>
               <a href="https://github.com/flarrel/ccle-lactate-workflow" aria-label="CCLE Lactate Workflow on GitHub">GitHub</a>
             </div>
           </div>
-          <div class="result result-lactate">
+          <div class="result">
             <strong>898 cell lines · 24 lineages</strong>
             <p>A clean run with the same pinned inputs reproduced all eight workflow outputs byte for byte.</p>
           </div>
+          <details class="demo">
+            <summary>View held-out predictions</summary>
+            <figure>
+              <a href="assets/lactate-plot.webp"><img src="assets/lactate-plot.webp" width="848" height="520" alt="Scatter plot of observed and predicted lactate on held-out tissue lineages." loading="lazy"></a>
+            </figure>
+          </details>
         </article>
 
         <article class="story" id="support" aria-labelledby="support-title">
@@ -158,11 +156,11 @@
             <p>I built a Node.js and PostgreSQL service that reads support screenshots, classifies intents, and uses automated browser, API, and release tests.</p>
             <p class="stack">Node.js · PostgreSQL · OpenCV · Selenium</p>
             <div class="actions">
-              <a class="button" href="https://github.com/flarrel/support-intake#routing-model-and-benchmarks" aria-label="Read Support Intake benchmark">Read benchmark</a>
+              <a href="https://github.com/flarrel/support-intake#routing-model-and-benchmarks" aria-label="Read Support Intake benchmark">Read benchmark</a>
               <a href="https://github.com/flarrel/support-intake" aria-label="Support Intake on GitHub">GitHub</a>
             </div>
           </div>
-          <div class="result result-support">
+          <div class="result">
             <strong>2.55% to 0.76%</strong>
             <p>OCR character error fell after OpenCV preprocessing across 77 rendered screenshots.</p>
             <p class="credit">Screenshot text from <a href="https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data">Banking77</a> by PolyAI, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
@@ -175,7 +173,61 @@
             </figure>
           </details>
         </article>
-      </div>
+      </section>
+      <section aria-labelledby="operations-details">
+        <h2 class="details-heading" id="operations-details">Operations AI projects</h2>
+
+        <article class="story" id="incident" aria-labelledby="incident-title">
+          <div class="story-copy">
+            <p class="eyebrow">Hosting operations</p>
+            <h3 id="incident-title">Hosting Incident Routing</h3>
+            <p>I built a Flask service that suggests queues for hosting alerts. It sends uncertain cases to operators and records overrides. Retried alerts reuse the original decision and repair partial writes.</p>
+            <p class="stack">Flask · PyTorch · PostgreSQL · MongoDB</p>
+            <div class="actions">
+              <a href="https://github.com/flarrel/hosting-incident-routing#routing-and-load-results">Read benchmark</a>
+              <a href="https://github.com/flarrel/hosting-incident-routing" aria-label="Hosting Incident Routing on GitHub">GitHub</a>
+            </div>
+          </div>
+          <div class="result">
+            <strong>0.882 vs. 0.815 macro-F1</strong>
+            <p>The model beat the rule baseline on 360 held-out synthetic alerts. The review policy deferred 64 alerts.</p>
+          </div>
+        </article>
+
+        <article class="story" id="triage" aria-labelledby="triage-title">
+          <div class="story-copy">
+            <p class="eyebrow">IT service desk</p>
+            <h3 id="triage-title">Service Request Triage</h3>
+            <p>I built a service that suggests IT queues, drafts replies from versioned runbooks, and leaves the final assignment to a reviewer.</p>
+            <p class="stack">FastAPI · SQLite · scikit-learn · llama.cpp</p>
+            <div class="actions">
+              <a href="https://github.com/flarrel/service-request-triage/blob/main/docs/evaluation.md">Read evaluation</a>
+              <a href="https://github.com/flarrel/service-request-triage/" aria-label="Service Request Triage on GitHub">GitHub</a>
+            </div>
+          </div>
+          <div class="result">
+            <strong>8 of 8 drafts cited the expected source</strong>
+            <p>On synthetic runbook questions, the service also abstained on all four unsupported requests.</p>
+          </div>
+        </article>
+
+        <article class="story" id="scheduling" aria-labelledby="scheduling-title">
+          <div class="story-copy">
+            <p class="eyebrow">Healthcare scheduling</p>
+            <h3 id="scheduling-title">Outpatient Scheduling Review</h3>
+            <p>I built a review queue that joins simulated scheduling and finance feeds, ranks appointments for reminder review, and retrieves cited procedures for coordinators.</p>
+            <p class="stack">Python · SQLite · scikit-learn · FHIR R4</p>
+            <div class="actions">
+              <a href="https://github.com/flarrel/outpatient-scheduling-review/blob/main/docs/evaluation.md">Read evaluation</a>
+              <a href="https://github.com/flarrel/outpatient-scheduling-review" aria-label="Outpatient Scheduling Review on GitHub">GitHub</a>
+            </div>
+          </div>
+          <div class="result">
+            <strong>18 vs. 4 no-shows in the top 44</strong>
+            <p>The model identified more no-shows than a historical-rate baseline at the same review capacity on a synthetic chronological holdout.</p>
+          </div>
+        </article>
+      </section>
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
@@ -195,7 +247,6 @@
     <nav aria-label="Contact and profile links">
       <a href="https://www.linkedin.com/in/farrell-gideon-1051bb326/">LinkedIn</a>
       <a href="https://github.com/flarrel">GitHub</a>
-      <a href="assets/Farrell-Gideon-Hutasoit-CV.pdf">CV (PDF)</a>
     </nav>
   </footer>
 </body>
