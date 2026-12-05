@@ -50,9 +50,9 @@
             <a class="button" href="assets/Farrell-Gideon-Hutasoit-Operations-AI-CV.pdf">Operations AI CV <span>(PDF)</span></a>
           </header>
           <ul class="project-list">
-            <li><a href="#incident"><strong>Hosting Incident Routing</strong><span>Monitoring alerts and operator overrides</span></a></li>
-            <li><a href="#triage"><strong>Service Request Triage</strong><span>IT queues and runbook-backed replies</span></a></li>
-            <li><a href="#scheduling"><strong>Outpatient Scheduling Review</strong><span>No-show risk and cited procedures</span></a></li>
+            <li><a href="#incident"><strong>Hosting Incident Routing</strong><span>PyTorch inference, monitoring, and cloud deployment</span></a></li>
+            <li><a href="#triage"><strong>Service Request Triage</strong><span>IT triage, local LLMs, and runbook RAG</span></a></li>
+            <li><a href="#scheduling"><strong>Outpatient Scheduling Review</strong><span>HIS and EMR integration, no-show risk, and RAG</span></a></li>
           </ul>
         </section>
       </div>
@@ -180,8 +180,8 @@
           <div class="story-copy">
             <p class="eyebrow">Hosting operations</p>
             <h3 id="incident-title">Hosting Incident Routing</h3>
-            <p>I built a Flask service that suggests queues for hosting alerts. It sends uncertain cases to operators and records overrides. Retried alerts reuse the original decision and repair partial writes.</p>
-            <p class="stack">Flask · PyTorch · PostgreSQL · MongoDB</p>
+            <p>I integrated PyTorch inference into a Flask API for hosting alerts. MongoDB stores the original measurements, and PostgreSQL records routing decisions and operator overrides. Retries reuse the original decision and repair partial writes. I deployed the service on a Linux VM and checked HTTPS, readiness, and authentication.</p>
+            <p class="stack">Python · Flask · PyTorch · PostgreSQL · MongoDB · Docker</p>
             <div class="actions">
               <a href="https://github.com/flarrel/hosting-incident-routing#routing-and-load-results">Read benchmark</a>
               <a href="https://github.com/flarrel/hosting-incident-routing" aria-label="Hosting Incident Routing on GitHub">GitHub</a>
@@ -189,7 +189,7 @@
           </div>
           <div class="result">
             <strong>0.882 vs. 0.815 macro-F1</strong>
-            <p>The model beat the rule baseline on 360 held-out synthetic alerts. The review policy deferred 64 alerts.</p>
+            <p>The model beat the rule baseline on 360 held-out synthetic alerts. On the Linux VM, increasing Gunicorn from one worker to two raised throughput from 129 to 146 requests/s in the same load test.</p>
           </div>
         </article>
 
@@ -197,8 +197,8 @@
           <div class="story-copy">
             <p class="eyebrow">IT service desk</p>
             <h3 id="triage-title">Service Request Triage</h3>
-            <p>I built a service that suggests IT queues, drafts replies from versioned runbooks, and leaves the final assignment to a reviewer.</p>
-            <p class="stack">FastAPI · SQLite · scikit-learn · llama.cpp</p>
+            <p>I built a FastAPI service and dashboard for IT requests. A trained classifier suggests a queue, and a local LLM decides whether to retrieve a runbook or escalate to manual review. The RAG workflow cites versioned runbook passages. The API redacts common contact and credential patterns and leaves final assignments to the reviewer.</p>
+            <p class="stack">Python · SQL (SQLite) · FastAPI · scikit-learn · llama.cpp</p>
             <div class="actions">
               <a href="https://github.com/flarrel/service-request-triage/blob/main/docs/evaluation.md">Read evaluation</a>
               <a href="https://github.com/flarrel/service-request-triage/" aria-label="Service Request Triage on GitHub">GitHub</a>
@@ -214,8 +214,8 @@
           <div class="story-copy">
             <p class="eyebrow">Healthcare scheduling</p>
             <h3 id="scheduling-title">Outpatient Scheduling Review</h3>
-            <p>I built a review queue that joins simulated scheduling and finance feeds, ranks appointments for reminder review, and retrieves cited procedures for coordinators.</p>
-            <p class="stack">Python · SQLite · scikit-learn · FHIR R4</p>
+            <p>I built a hospital scheduling prototype that validates and combines simulated hospital information system (HIS), electronic medical record (EMR), and Business Central–style finance feeds. A no-show model prioritizes reminder review, and a RAG feature uses a local LLM to select cited handbook excerpts for coordinators. I checked that the queue ran in Docker and local Kubernetes.</p>
+            <p class="stack">Python · SQL (SQLite) · scikit-learn · FHIR R4 · Docker · Kubernetes</p>
             <div class="actions">
               <a href="https://github.com/flarrel/outpatient-scheduling-review/blob/main/docs/evaluation.md">Read evaluation</a>
               <a href="https://github.com/flarrel/outpatient-scheduling-review" aria-label="Outpatient Scheduling Review on GitHub">GitHub</a>
