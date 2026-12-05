@@ -25,9 +25,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .home { color: var(--ink); font-weight: 660; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem; }
 nav a { display: inline-flex; align-items: center; min-height: 2.4rem; font-weight: 600; }
-.button { display: inline-flex; align-items: center; padding: .28rem .7rem; background: var(--ink); color: white; text-decoration: none; }
+.button { display: inline-flex; align-items: center; min-height: 2.15rem; padding: .28rem .7rem; background: var(--ink); color: white; text-decoration: none; }
 .button:hover { background: var(--accent); color: white; }
-.button-small { min-height: 2.15rem; }
 
 .intro { padding-block: clamp(1.25rem, 4vw, 2.6rem) clamp(1.1rem, 3vw, 2rem); }
 h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.12rem, 5.25vw, 3.8rem); line-height: 1.07; letter-spacing: -.042em; }
@@ -36,7 +35,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); line-height: 1.2; letter-spacing: -
 .project-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(.75rem, 4vw, 3rem); margin-top: .75rem; }
 .group-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .15rem .55rem; padding: .55rem 0; border-top: 2px solid var(--ink); }
 .group-heading h3 { font-size: 1.12rem; letter-spacing: -.01em; }
-.group-heading a { display: inline-flex; align-items: baseline; gap: .27rem; padding-block: .15rem; font-size: .9rem; font-weight: 630; }
+.group-heading .button { gap: .27rem; font-size: .9rem; font-weight: 630; }
 .group-heading span { font-weight: 500; }
 .project-list { padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .project-list li { border-bottom: 1px solid var(--line); }
@@ -73,8 +72,8 @@ h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); line-height: 1.2; letter-spacing: -
 @media (max-width: 40rem) {
   .wrap { width: calc(100% - 2rem); }
   .group-heading { display: block; }
-  .group-heading a { min-height: 1.75rem; font-size: .875rem; }
-  .group-heading a span { display: none; }
+  .group-heading .button { min-height: 1.85rem; margin-top: .2rem; padding-inline: .45rem; font-size: .875rem; }
+  .group-heading .button span { display: none; }
   .story, .about { grid-template-columns: 1fr; }
 }
 
