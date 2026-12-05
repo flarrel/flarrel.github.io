@@ -65,7 +65,8 @@
           <div class="story-copy">
             <p class="eyebrow">Multimodal RAG</p>
             <h3 id="packaging-title">Packaging Evidence Lookup</h3>
-            <p>I built a FastAPI service that combines text and label images to rerank DailyMed records. It checks each generated answer against the cited label.</p>
+            <p>I built a FastAPI service that combines text and label images to rerank DailyMed records<br>
+              It checks each generated answer against the cited label</p>
             <p class="stack">Python · PyTorch · Qdrant · FastAPI</p>
             <div class="actions">
               <a href="https://github.com/flarrel/packaging-evidence-lookup/blob/main/RESULTS.md" aria-label="Read Packaging Evidence Lookup results">Read benchmark</a>
@@ -74,13 +75,13 @@
           </div>
           <div class="result">
             <strong>14/42 to 42/42</strong>
-            <p>Top-1 retrieval improved when the reranker used reference label images on held-out queries.</p>
+            <p>Top-1 retrieval improved when the reranker used reference label images on held-out queries</p>
           </div>
           <details class="demo">
             <summary>View API screenshot</summary>
             <figure>
               <a href="assets/packaging-api.webp"><img src="assets/packaging-api.webp" width="1440" height="1450" alt="Swagger UI shows a package-code query and an HTTP 200 response that cites DailyMed." loading="lazy"></a>
-              <figcaption>Swagger UI running a package-code query and returning its source.</figcaption>
+              <figcaption>Swagger UI running a package-code query and returning its source</figcaption>
             </figure>
           </details>
         </article>
@@ -89,7 +90,7 @@
           <div class="story-copy">
             <p class="eyebrow">Industrial machine learning</p>
             <h3 id="heating-title">Batch Heating Surrogate</h3>
-            <p>I built a heat-balance simulator, trained models to forecast vessel temperature, and used the selected model to recommend heater settings within simulated operating limits.</p>
+            <p>I built a heat-balance simulator, trained models to forecast vessel temperature, and used the selected model to recommend heater settings within simulated operating limits</p>
             <p class="stack">Python · scikit-learn · PyTorch · pandas</p>
             <div class="actions">
               <a href="https://github.com/flarrel/batch-heating-surrogate#reference-results" aria-label="Read Batch Heating Surrogate results">Read benchmark</a>
@@ -98,7 +99,8 @@
           </div>
           <div class="result">
             <strong>0.392 vs. 1.903 °C</strong>
-            <p>Mean absolute error for ridge regression and the persistence baseline on held-out nominal simulation data. In a separate simulation, 72 of 74 recommended settings met both temperature constraints.</p>
+            <p>Mean absolute error for ridge regression and the persistence baseline on held-out nominal simulation data<br>
+              In a separate simulation, 72 of 74 recommended settings met both temperature constraints</p>
           </div>
         </article>
 
@@ -106,7 +108,8 @@
           <div class="story-copy">
             <p class="eyebrow">Vision-language agents</p>
             <h3 id="manual-title">Equipment Manual QA</h3>
-            <p>I built a SmolVLM agent that retrieves a manual page, opens the image when the text is incomplete, and cites the page or abstains when evidence is missing. In the example below, it identified the blue AUX connector on page Jade-2-p3.</p>
+            <p>I built a SmolVLM agent that retrieves a manual page, opens the image when the text is incomplete, and cites the page or abstains when evidence is missing<br>
+              In the example below, it identified the blue AUX connector on page Jade-2-p3</p>
             <p class="stack">Python · SmolVLM · PyTorch</p>
             <div class="actions">
               <a href="https://github.com/flarrel/equipment-manual-qa/blob/main/docs/results.md" aria-label="Read Equipment Manual QA results">Read benchmark</a>
@@ -115,7 +118,7 @@
           </div>
           <div class="result">
             <strong>22/24 grounded outcomes</strong>
-            <p>Selective image reading scored 22/24 with 12 image calls, versus 16/24 with 24 calls for always-image reading on synthetic manuals.</p>
+            <p>Selective image reading scored 22/24 with 12 image calls, versus 16/24 with 24 calls for always-image reading on synthetic manuals</p>
           </div>
           <details class="demo">
             <summary>View example manual page</summary>
@@ -129,7 +132,7 @@
           <div class="story-copy">
             <p class="eyebrow">Scientific machine learning</p>
             <h3 id="lactate-title">CCLE Lactate Workflow</h3>
-            <p>I built a Nextflow pipeline that joins expression and metabolomics data and tests prediction on tissue lineages held out from training.</p>
+            <p>I built a Nextflow pipeline that joins expression and metabolomics data and tests prediction on tissue lineages held out from training</p>
             <p class="stack">Nextflow · Python · scikit-learn</p>
             <div class="actions">
               <a href="https://github.com/flarrel/ccle-lactate-workflow/blob/main/RESULTS.md" aria-label="Read CCLE Lactate Workflow results">Read results</a>
@@ -138,7 +141,7 @@
           </div>
           <div class="result">
             <strong>898 cell lines · 24 lineages</strong>
-            <p>A clean run with the same pinned inputs reproduced all eight workflow outputs byte for byte.</p>
+            <p>A clean run with the same pinned inputs reproduced all eight workflow outputs byte for byte</p>
           </div>
           <details class="demo">
             <summary>View held-out predictions</summary>
@@ -152,7 +155,7 @@
           <div class="story-copy">
             <p class="eyebrow">OCR &amp; software testing</p>
             <h3 id="support-title">Support Intake</h3>
-            <p>I built a Node.js and PostgreSQL service that reads support screenshots, classifies intents, and uses automated browser, API, and release tests.</p>
+            <p>I built a Node.js and PostgreSQL service that reads support screenshots, classifies intents, and uses automated browser, API, and release tests</p>
             <p class="stack">Node.js · PostgreSQL · OpenCV · Selenium</p>
             <div class="actions">
               <a href="https://github.com/flarrel/support-intake#routing-model-and-benchmarks" aria-label="Read Support Intake benchmark">Read benchmark</a>
@@ -161,14 +164,14 @@
           </div>
           <div class="result">
             <strong>2.55% to 0.76%</strong>
-            <p>OCR character error fell after OpenCV preprocessing across 77 rendered screenshots.</p>
-            <p class="credit">Screenshot text from <a href="https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data">Banking77</a> by PolyAI, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+            <p>OCR character error fell after OpenCV preprocessing across 77 rendered screenshots</p>
+            <p class="credit">Screenshot text from <a href="https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data">Banking77</a> by PolyAI, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
           </div>
           <details class="demo">
             <summary>View app screenshot</summary>
             <figure>
               <a href="assets/support-intake-app.webp"><img src="assets/support-intake-app.webp" width="1440" height="1100" alt="Support Intake dashboard with a screenshot ticket in the review queue, extracted text, and a suggested routing category." loading="lazy"></a>
-              <figcaption>Support Intake extracted a request from a rendered screenshot and sent it to the review queue.</figcaption>
+              <figcaption>Support Intake extracted a request from a rendered screenshot and sent it to the review queue</figcaption>
             </figure>
           </details>
         </article>
@@ -180,7 +183,10 @@
           <div class="story-copy">
             <p class="eyebrow">Hosting operations</p>
             <h3 id="incident-title">Hosting Incident Routing</h3>
-            <p>I integrated PyTorch inference into a Flask API for hosting alerts. MongoDB stores the original measurements, and PostgreSQL records routing decisions and operator overrides. Retries reuse the original decision and repair partial writes. I deployed the service on a Linux VM and checked HTTPS, readiness, and authentication.</p>
+            <p>I integrated PyTorch inference into a Flask API for hosting alerts<br>
+              MongoDB stores the original measurements, and PostgreSQL records routing decisions and operator overrides<br>
+              Retries reuse the original decision and repair partial writes<br>
+              I deployed the service on a Linux VM and checked HTTPS, readiness, and authentication</p>
             <p class="stack">Python · Flask · PyTorch · PostgreSQL · MongoDB · Docker</p>
             <div class="actions">
               <a href="https://github.com/flarrel/hosting-incident-routing#routing-and-load-results">Read benchmark</a>
@@ -189,7 +195,8 @@
           </div>
           <div class="result">
             <strong>0.882 vs. 0.815 macro-F1</strong>
-            <p>The model beat the rule baseline on 360 held-out synthetic alerts. On the Linux VM, increasing Gunicorn from one worker to two raised throughput from 129 to 146 requests/s in the same load test.</p>
+            <p>The model beat the rule baseline on 360 held-out synthetic alerts<br>
+              On the Linux VM, increasing Gunicorn from one worker to two raised throughput from 129 to 146 requests/s in the same load test</p>
           </div>
         </article>
 
@@ -197,7 +204,10 @@
           <div class="story-copy">
             <p class="eyebrow">IT service desk</p>
             <h3 id="triage-title">Service Request Triage</h3>
-            <p>I built a FastAPI service and dashboard for IT requests. A trained classifier suggests a queue, and a local LLM decides whether to retrieve a runbook or escalate to manual review. The RAG workflow cites versioned runbook passages. The API redacts common contact and credential patterns and leaves final assignments to the reviewer.</p>
+            <p>I built a FastAPI service and dashboard for IT requests<br>
+              A trained classifier suggests a queue, and a local LLM decides whether to retrieve a runbook or escalate to manual review<br>
+              The RAG workflow cites versioned runbook passages<br>
+              The API redacts common contact and credential patterns and leaves final assignments to the reviewer</p>
             <p class="stack">Python · SQL (SQLite) · FastAPI · scikit-learn · llama.cpp</p>
             <div class="actions">
               <a href="https://github.com/flarrel/service-request-triage/blob/main/docs/evaluation.md">Read evaluation</a>
@@ -206,7 +216,7 @@
           </div>
           <div class="result">
             <strong>8 of 8 drafts cited the expected source</strong>
-            <p>On synthetic runbook questions, the service also abstained on all four unsupported requests.</p>
+            <p>On synthetic runbook questions, the service also abstained on all four unsupported requests</p>
           </div>
         </article>
 
@@ -214,7 +224,9 @@
           <div class="story-copy">
             <p class="eyebrow">Healthcare scheduling</p>
             <h3 id="scheduling-title">Outpatient Scheduling Review</h3>
-            <p>I built a hospital scheduling prototype that validates and combines simulated hospital information system (HIS), electronic medical record (EMR), and Business Central–style finance feeds. A no-show model prioritizes reminder review, and a RAG feature uses a local LLM to select cited handbook excerpts for coordinators. I checked that the queue ran in Docker and local Kubernetes.</p>
+            <p>I built a hospital scheduling prototype that validates and combines simulated hospital information system (HIS), electronic medical record (EMR), and Business Central–style finance feeds<br>
+              A no-show model prioritizes reminder review, and a RAG feature uses a local LLM to select cited handbook excerpts for coordinators<br>
+              I checked that the queue ran in Docker and local Kubernetes</p>
             <p class="stack">Python · SQL (SQLite) · scikit-learn · FHIR R4 · Docker · Kubernetes</p>
             <div class="actions">
               <a href="https://github.com/flarrel/outpatient-scheduling-review/blob/main/docs/evaluation.md">Read evaluation</a>
@@ -223,7 +235,7 @@
           </div>
           <div class="result">
             <strong>18 vs. 4 no-shows in the top 44</strong>
-            <p>The model identified more no-shows than a historical-rate baseline at the same review capacity on a synthetic chronological holdout.</p>
+            <p>The model identified more no-shows than a historical-rate baseline at the same review capacity on a synthetic chronological holdout</p>
           </div>
         </article>
       </section>
@@ -232,8 +244,9 @@
     <section class="about" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About me</h2>
       <div>
-        <p>I study Computer Science in the Intelligent Systems stream at BINUS University in Tangerang, Indonesia, and expect to graduate in 2028. I’m interested in applied AI internships where I can build prototypes, design evaluations, and work through model failure cases.</p>
-        <p class="education">Coursework includes machine learning, computer vision, natural language processing, and deep learning.</p>
+        <p>I study Computer Science in the Intelligent Systems stream at BINUS University in Tangerang, Indonesia, and expect to graduate in 2028<br>
+              I’m interested in applied AI internships where I can build prototypes, design evaluations, and work through model failure cases</p>
+        <p class="education">Coursework includes machine learning, computer vision, natural language processing, and deep learning</p>
       </div>
     </section>
   </main>
